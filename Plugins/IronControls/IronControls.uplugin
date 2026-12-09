@@ -1,0 +1,15 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Iron Tithe Controls",
+	"Description": "Controls guide for the Chapter I spawn and the pause menu.",
+	"Category": "UI",
+	"Modules": [
+		{
+			"Name": "IronControls",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
