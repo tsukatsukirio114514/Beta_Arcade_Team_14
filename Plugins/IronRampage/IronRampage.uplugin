@@ -1,0 +1,11 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Iron Rampage",
+    "Description": "Phase two terrain interactions for the Iron Tithe boss arenas.",
+    "Category": "Gameplay",
+    "EnabledByDefault": true,
+    "CanContainContent": false,
+    "Modules": [ { "Name": "IronRampage", "Type": "Runtime", "LoadingPhase": "Default" } ]
+}
